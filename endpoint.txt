@@ -1,0 +1,24 @@
+
+
+BUSINESS LOGIC FLOW
+
+Step 1: Create Riders
+POST /api/riders
+Body: {"name": "Alice", "phone": "1111111111", "city": "NYC", "location": "Midtown"}
+POST /api/riders
+Body: {"name": "Bob", "phone": "2222222222", "city": "NYC", "location": "Uptown"}
+Step 2: Create Drivers
+POST /api/drivers
+Body: {"name": "Driver1", "vehicleNumber": "CAR001", "city": "NYC"}
+POST /api/drivers
+Body: {"name": "Driver2", "vehicleNumber": "CAR002", "city": "NYC"}
+ Step 3: Request Ride
+POST /api/rides
+Body: {"riderId": 1, "distance": 5.0}
+Step 4: Update Ride Status
+PATCH /api/rides/1?status=Accepted
+PATCH /api/rides/1?status=Ongoing
+PATCH /api/rides/1?status=Completed
+Step 5: Verify Driver Availability
+GET /api/drivers
+Check that completed ride's driver is now AVAILABLE

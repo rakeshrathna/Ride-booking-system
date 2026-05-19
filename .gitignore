@@ -1,0 +1,25 @@
+# Java
+*.class
+*.jar
+target/
+*.iml
+.idea/
+*.log
+
+# Node
+node_modules/
+dist/
+build/
+.env
+.nyc_output
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+
+# Logs
+logs/
